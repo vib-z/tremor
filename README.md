@@ -188,7 +188,7 @@ I'm working toward agents that run an always-on company by themselves, on any ma
 ## More from the creator
 
 - [faceplate](https://github.com/vib-z/faceplate): live terminal dashboards that you and your agents both read.
-- [stampede](https://github.com/vib-z/stampede): send a task from your phone, and a Claude Code lead does it in Herdr on your Mac with other agents. Nothing is merged, sent or spent until you say yes.
+- [stampede](https://github.com/vib-z/stampede): send a task from your phone, and a Claude Code lead does it in Herdr on your Mac with other agents. By default nothing is merged, sent or spent until you say yes.
 - [herdr-layouts](https://github.com/vib-z/herdr-layouts): seven layouts for the Herdr app, each with its own mod, a recipe and a recorded demo.
 
 ## License
