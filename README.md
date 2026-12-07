@@ -179,6 +179,18 @@ packages/, docs/spec.md, docs/design/   an earlier standalone client design, she
 
 Run the tests with `bun test modpack/test`.
 
+## Made by
+
+[Vaibhav Rana](https://github.com/vib-z) · [@vib_z on X](https://x.com/vib_z) · [LinkedIn](https://www.linkedin.com/in/vaibhav-rana1)
+
+I'm working toward agents that run an always-on company by themselves, on any machine, acting on live feedback from the real world. Each project below is one piece of that.
+
+## More from the creator
+
+- [faceplate](https://github.com/vib-z/faceplate): live terminal dashboards that you and your agents both read.
+- [stampede](https://github.com/vib-z/stampede): send a task from your phone, and a Claude Code lead does it in Herdr on your Mac with other agents. By default nothing is merged, sent or spent until you say yes.
+- [herdr-layouts](https://github.com/vib-z/herdr-layouts): seven layouts for the Herdr app, each with its own mod, a recipe and a recorded demo.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Third-party code and icons keep their own licenses; see [modpack/NOTICE.md](modpack/NOTICE.md) and [modpack/licenses/](modpack/licenses).
