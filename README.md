@@ -149,7 +149,7 @@ Every action is also a command, so it can be bound in `keys.json` or run as `her
 
 ## Status and limits
 
-Private and in daily use. Built and reviewed against Herdr 0.1.15 and herdr-core 0.1.20.
+In daily use. Built and reviewed against Herdr 0.1.15 and herdr-core 0.1.20.
 
 Chat support:
 
